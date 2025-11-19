@@ -1,0 +1,168 @@
+/* ---------- General page layout ---------- */
+body {
+    font-family: "Inter", "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #eef2ff, #f8fafc);
+    margin: 0;
+    padding: 0;
+    color: #1e293b;
+}
+
+/* Title */
+h2 {
+    text-align: center;
+    padding: 24px 0 6px 0;
+    font-weight: 700;
+    color: #0f172a;
+    letter-spacing: -0.5px;
+}
+
+/* ---------- Main container ---------- */
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* ---------- Card styles ---------- */
+.card {
+    background: rgba(255, 255, 255, 0.85);
+    border-radius: 16px;
+    padding: 22px;
+    margin-bottom: 24px;
+    box-shadow: 0 8px 28px rgba(15, 23, 42, 0.08);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 32px rgba(15, 23, 42, 0.12);
+}
+
+/* ---------- Inputs ---------- */
+input[type="file"] {
+    margin-top: 8px;
+    font-size: 15px;
+    padding: 10px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    background: #fff;
+    transition: box-shadow .2s;
+}
+
+input[type="file"]:hover {
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.20);
+}
+
+/* ---------- Buttons ---------- */
+button {
+    margin-top: 14px;
+    padding: 12px 20px;
+    font-size: 15px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    background: linear-gradient(90deg, #2563eb, #1d4ed8);
+    color: white;
+    font-weight: 600;
+    transition: box-shadow .2s, transform .2s;
+}
+
+button:hover {
+    box-shadow: 0 8px 20px rgba(37, 99, 235, 0.25);
+    transform: translateY(-2px);
+}
+
+button:disabled {
+    background: #93c5fd;
+    cursor: not-allowed;
+    box-shadow: none;
+    transform: none;
+}
+
+/* ---------- Result section ---------- */
+#result {
+    display: none;
+}
+
+#result h3 {
+    margin-top: 0;
+}
+
+#labelText {
+    font-size: 22px;
+    font-weight: 700;
+    padding: 6px 16px;
+    border-radius: 20px;
+    display: inline-block;
+}
+
+.fake-result {
+    background: rgba(239, 68, 68, 0.15);
+    color: #b91c1c;
+}
+
+.real-result {
+    background: rgba(34, 197, 94, 0.15);
+    color: #15803d;
+}
+
+#scoreText {
+    font-weight: 700;
+    color: #334155;
+}
+
+/* ---------- Image container ---------- */
+#imageContainer {
+    margin-top: 16px;
+    text-align: center;
+    width: 700px;
+    height: 500px;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(145deg, #e2e8f0, #f8fafc);
+    border-radius: 16px;
+    box-shadow: 
+        inset 0 0 18px rgba(0, 0, 0, 0.06),
+        0 6px 20px rgba(15, 23, 42, 0.12);
+
+    border: 1px solid rgba(148, 163, 184, 0.25);
+}
+
+#imageContainer img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+    border-radius: 12px;
+    transition: transform .25s ease-out;
+}
+
+/* Subtle zoom effect */
+#imageContainer img:hover {
+    transform: scale(1.015);
+}
+
+/* ---------- Progress text ---------- */
+#progress {
+    margin-top: 12px;
+    font-style: italic;
+    color: #475569;
+    font-size: 14px;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 600px) {
+    button {
+        width: 100%;
+    }
+
+    #imageContainer {
+        width: 100%;
+        height: 320px;
+    }
+}

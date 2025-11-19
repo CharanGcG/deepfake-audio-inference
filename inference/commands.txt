@@ -1,0 +1,1 @@
+uvicorn inference.app:app --reload --port 8080

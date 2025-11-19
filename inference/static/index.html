@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>AASIST - Inference UI</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+
+  <style>
+    body { font-family: Arial, sans-serif; padding: 24px; max-width: 900px; margin: auto; }
+    .card { border: 1px solid #ddd; padding: 16px; border-radius: 8px; margin-bottom: 12px; }
+    button { padding: 8px 14px; font-size: 16px; }
+    #result { margin-top: 12px; }
+    img { max-width: 100%; border: 1px solid #ccc; margin-top: 8px; }
+  </style>
+</head>
+<body>
+  <h2>AASIST Inference (Audio)</h2>
+
+  <div class="card">
+    <label>Select audio file (wav/flac/mp3/m4a/ogg):</label><br />
+    <input type="file" id="fileInput" accept="audio/*" />
+    <button id="submitBtn">Upload & Predict</button>
+    <div id="progress" style="margin-top:8px;"></div>
+  </div>
+
+  <div id="result" class="card" style="display:none;">
+    <h3>Result</h3>
+    <div><strong>Label:</strong> <span id="labelText"></span></div>
+    <div><strong>Real score:</strong> <span id="scoreText"></span></div>
+    <div id="imageContainer"></div>
+  </div>
+
+  <script src="/static/main.js"></script>
+</body>
+</html>
